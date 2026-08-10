@@ -172,7 +172,7 @@ body.scroll-lock {
 }
 .sc-greeting {
 	position: relative;
-	background: linear-gradient(#dbe6ff, #ffffff);
+	background: linear-gradient(#dbe6ff, #fff);
 	padding: 10rem 2rem;
 	box-sizing: border-box;
 	overflow-x: hidden;
@@ -273,6 +273,7 @@ body.scroll-lock {
 }
 .calendar-area .date:last-child {
 	position: relative;
+	color: #fff;
 }
 .calendar-area .date:last-child::after {
 	position: absolute;
@@ -281,11 +282,12 @@ body.scroll-lock {
 	transform: translateX(-50%);
 	display: block;
 	/* content: "♡"; */
-	content: "🤍";
+	/* content: "🤍"; */
+	content: "🖤";
 	clear: both;
 	width: 5rem;
 	height: 5rem;
-	font-size: 3.4rem;
+	font-size: 3.2rem;
 	color: rgb(207, 0, 0);
 	z-index: -1;
 }
