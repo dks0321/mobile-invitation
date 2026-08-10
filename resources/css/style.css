@@ -50,100 +50,16 @@ body {
 	font-family: "Gowun dodum", sans-serif;
 	color: #1a1f27;
 }
-*,
-body,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-div,
-p,
-address,
-ul,
-ol,
-li,
-dl,
-dt,
-dd,
-table,
-th,
-td,
-form,
-fieldset,
-legend,
-hr,
-img {
-	padding: 0;
-	margin: 0;
-	box-sizing: border-box;
-	font-style: normal;
-	letter-spacing: 0.1px;
-}
-h2,
-h3,
-h4,
-p,
-span,
-input,
-textarea,
-select,
-li,
-b,
-strong,
-i,
-a,
-button,
-td {
-	font-family: "Gowun dodum", sans-serif;
-	color: #1e1e23;
-}
-h2,
-h3,
-h4 {
-	font-weight: 600;
-	letter-spacing: 0;
-}
-a {
-	text-decoration: none;
-	color: #1e1e23;
-}
-a,
-span,
-button,
-strong,
-b,
-i,
-label {
-	display: inline-block;
-	box-sizing: border-box;
-}
-b,
-strong {
-	font-weight: 700;
-}
-button {
-	border: none;
-	background: transparent;
-	cursor: pointer;
-}
-ul,
-ol,
-li {
-	list-style: none;
-}
-table {
-	margin: 0;
-	padding: 0;
-	border-spacing: 0;
-	border: 0;
-}
-img,
-fieldset {
-	border: 0;
-	vertical-align: top;
-}
+*, body, h1, h2, h3, h4, h5, h6, div, p, address, ul, ol, li, dl, dt, dd, table, th, td, form, fieldset, legend, hr, img { padding: 0; margin: 0; box-sizing: border-box; font-style: normal; letter-spacing: 0.1px; }
+h2, h3, h4, p, span, input, textarea, select, li, b, strong, i, a, button, td { font-family: "Gowun dodum", sans-serif; color: #1e1e23; }
+h2, h3, h4 { font-weight: 600; letter-spacing: 0; }
+a { text-decoration: none; color: #1e1e23; }
+a, span, button, strong, b, i, label { display: inline-block; box-sizing: border-box; }
+b, strong { font-weight: 700; }
+button { border: none; background: transparent; cursor: pointer; }
+ul, ol, li { list-style: none; }
+table { margin: 0; padding: 0; border-spacing: 0; border: 0; }
+img, fieldset { border: 0; vertical-align: top; }
 textarea {
 	overflow-y: auto;
 }
@@ -174,12 +90,10 @@ input[type="radio"] {
 body.scroll-lock {
 	overflow: hidden;
 }
-
 .container {
 	max-width: 72rem;
 	min-width: 32rem;
 	margin: 0 auto;
-	/* overflow-x: hidden; */
 }
 .bgm-box {
 	width: 4rem;
@@ -210,7 +124,6 @@ body.scroll-lock {
 	padding: 10rem 0 2rem;
 	overflow: hidden;
 }
-/* .main .frame {margin: 0 auto;width: 28rem;height: 56rem;border-radius: 50%;overflow: hidden;} */
 .main .name {
 	font-size: 1.2rem;
 	font-family: "Inria", serif;
@@ -237,10 +150,7 @@ body.scroll-lock {
 	opacity: 0;
 	animation: write 3.5s steps(20, end) forwards;
 }
-@keyframes write {
-	to {
-		opacity: 1;
-	}
+@keyframes write { to { opacity: 1; }
 }
 
 .main .wedding-info-area .location-box {
@@ -322,7 +232,6 @@ body.scroll-lock {
 	min-height: 488px;
 	background: #fff;
 	overflow: hidden;
-	/* background: url(../img/calendar-bg.png) no-repeat center; */
 }
 .sc-calendar .group-calendar {
 	position: absolute;
@@ -331,14 +240,14 @@ body.scroll-lock {
 	padding: 9rem 2rem;
 	z-index: 1;
 }
-.calendar_area {
+.calendar-area {
 	margin-top: 2.4rem;
 }
-.calendar_area .week_box {
+.calendar-area .week_box {
 	display: flex;
 	align-items: center;
 }
-.calendar_area .week {
+.calendar-area .week {
 	flex: 1;
 	height: 4rem;
 	line-height: 4rem;
@@ -349,11 +258,11 @@ body.scroll-lock {
 	color: #3b3b3b;
 	text-align: center;
 }
-.calendar_area .date_box {
+.calendar-area .date_box {
 	display: flex;
 	align-items: center;
 }
-.calendar_area .date {
+.calendar-area .date {
 	flex: 1;
 	height: 5rem;
 	line-height: 5rem;
@@ -362,22 +271,23 @@ body.scroll-lock {
 	text-align: center;
 	border-bottom: 1px solid #999;
 }
-.calendar_area .date:last-child {
+.calendar-area .date:last-child {
 	position: relative;
 }
-.calendar_area .date:last-child::after {
+.calendar-area .date:last-child::after {
 	position: absolute;
 	top: 0;
 	left: 50%;
 	transform: translateX(-50%);
 	display: block;
-	content: "♡";
+	/* content: "♡"; */
+	content: "🤍";
 	clear: both;
 	width: 5rem;
 	height: 5rem;
-	font-size: 4rem;
-	font-weight: 400;
+	font-size: 3.4rem;
 	color: rgb(207, 0, 0);
+	z-index: -1;
 }
 .calendar-bg {
 	position: absolute;
@@ -421,49 +331,41 @@ body.scroll-lock {
 	background-size: contain;
 	animation: bounce 1.5s ease-in-out infinite;
 }
-
 .dday-box {
 	display: inline-flex;
 	align-items: center;
 	white-space: nowrap;
 	min-height: 24px;
 }
-
 .dday-box.typing::after {
 	content: "|";
 	margin-left: 2px;
 	animation: cursor 0.7s infinite;
 }
-
 .dday-box.done::after {
 	animation:
 		cursor 0.7s 3,
 		hideCursor 0s 2.1s forwards;
 }
-
 .typing-word {
 	display: inline-block;
 }
-
 .ico-love {
 	display: inline-block;
 	transform: scale(0);
 	animation: heartPop 0.45s cubic-bezier(0.2, 1.6, 0.3, 1) forwards;
 	margin: 0 3px;
 }
-
 @keyframes cursor {
 	50% {
 		opacity: 0;
 	}
 }
-
 @keyframes hideCursor {
 	to {
 		opacity: 0;
 	}
 }
-
 @keyframes heartPop {
 	0% {
 		transform: scale(0);
@@ -478,7 +380,6 @@ body.scroll-lock {
 		opacity: 1;
 	}
 }
-
 @keyframes bounce {
 	0%,
 	100% {
@@ -494,11 +395,9 @@ body.scroll-lock {
 		transform: translateY(-2px);
 	}
 }
-
 .sc-location {
 	padding: 9rem 0 5rem;
 	text-align: center;
-	/* background: #f0f4ff; */
 	background: linear-gradient(#f0f4ff 8%, #fffceb);
 }
 .sc-location .link-tel {
@@ -578,7 +477,6 @@ body.scroll-lock {
 }
 .sc-gallery {
 	padding: 9rem 2rem;
-	/* background: #fff; */
 	background: linear-gradient(#fffceb, #f0f4ff);
 }
 .sc-gallery .tit {
@@ -592,7 +490,7 @@ body.scroll-lock {
 	display: grid;
 	grid-template-columns: 1fr 1fr 1fr;
 	gap: 10px;
-	margin-top: 2rem; /*height: 325px;overflow: hidden;*/
+	margin-top: 2rem;
 }
 .gallery-item {
 	height: 120px;
