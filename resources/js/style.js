@@ -1,5 +1,8 @@
 $(function () {
 
+    //top button
+    $(".btn-top").on("click", function () { $("html, body").animate({ scrollTop: 0 }, 600); });
+
     //파티클
     let isRunning = true;
 
@@ -98,6 +101,8 @@ $(function () {
         gallerySwiper.slideTo($(this).index(), 0);
         $('body').addClass('scroll-lock');
 
+        // 안내 문구
+    $('.gallery-notice') .stop(true, true) .fadeIn(400) .delay(3000) .fadeOut(400);
     });
 
     // 닫기
