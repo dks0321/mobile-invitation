@@ -166,9 +166,9 @@ body.scroll-lock { overflow: hidden; }
 .account-item .btn-copy { color: #555; font-weight: 600; } 
 
 /* 모청 링크 공유 */
-.sc-share { position: relative; padding: 4rem 2rem 4rem; background: linear-gradient(135deg, #f9e9e8, #eee8f5); overflow: hidden; } 
+.sc-share { position: relative; padding: 4rem 2rem 6rem; background: linear-gradient(135deg, #f9e9e8, #eee8f5); overflow: hidden; } 
 .sc-share::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.4; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); } 
-.sc-share .btn-copy {display: flex; justify-content: center; align-items: center; gap: 12px;margin-top: 2rem;width: 100%;padding: 1rem 0;border-radius: 1rem; color: #fff;font-size: 12px;background: rgba(152, 125, 131, 0.78);backdrop-filter: blur(12px);-webkit-backdrop-filter: blur(12px);border: 1px solid rgba(255, 255, 255, 0.3); box-shadow: 0 2px 8px rgb(152 125 131 / 40%), inset 0 1px 1px rgba(255, 255, 255, 0.25);}
-.sc-share .btn-copy img { width: 1.4rem; height: 1.4rem; } 
+.sc-share .btn-copy {display: flex; justify-content: center; align-items: center; gap: 12px;margin-top: 2rem;width: 100%;padding: 1rem 0;border-radius: 1rem;color: #fff;font-size: 14px;background: rgba(152, 125, 131, 0.78);backdrop-filter: blur(12px);-webkit-backdrop-filter: blur(12px);border: 1px solid rgba(255, 255, 255, 0.3); box-shadow: 0 2px 8px rgb(152 125 131 / 40%), inset 0 1px 1px rgba(255, 255, 255, 0.25);}
+.sc-share .btn-copy img {width: 1.4rem; height: 1.4rem;} 
 
 footer { padding: 2rem 0; text-align: center; color: #707070; font-size: 1rem; } 
