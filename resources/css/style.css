@@ -34,9 +34,9 @@ body.scroll-lock { overflow: hidden; }
 .bgm-box { position: absolute; right: 20px; top: 20px; z-index: 4; display: flex; align-items: center; gap: 10px; padding: 7px 15px 7px 7px; } 
 .bgm-lp { position: relative; display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 32px; height: 32px; border: 0; border-radius: 50%; background: #00000065; cursor: pointer; } 
 .bgm-lp::after { position: absolute; display: block; content: ''; width: 32px; height: 32px; background: url(../img/ico-lp2.png) no-repeat center; background-size: contain; } 
-.bgm-info { opacity: 0.8; } 
-.bgm-tit { color: #51463e; color: #fff; font-size: 11px; font-weight: 500; } 
-.bgm-artist { color: #99918b; color: #fff; font-size: 10px; } 
+.bgm-info {opacity: 0.8;} 
+.bgm-tit {color: #51463e; color: #fff;font-size: 11px;} 
+.bgm-artist {color: #99918b; color: #fff;font-size: 9px;} 
 .bgm-lp:focus-visible { outline: 2px solid #8c6f5c; outline-offset: 3px; } 
 .bgm-lp .ico { width: 32px; height: 32px; animation: rotateBgm 4s linear infinite; animation-play-state: paused; } 
 .bgm-box.is-playing .bgm-lp .ico { animation-play-state: running; } 
