@@ -79,6 +79,7 @@ body.scroll-lock { overflow: hidden; }
 
 /* 일정 달력 */
 .sc-calendar { position: relative; min-height: 488px; background: #fff; overflow: hidden; } 
+.sc-calendar::after {content: "";position: absolute;inset: 0;pointer-events: none;opacity: 0.3;background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");} 
 .sc-calendar .group-calendar { position: absolute; top: 0; width: 100%; padding: 9rem 2rem; z-index: 1; } 
 .calendar-area { margin-top: 2.4rem; } 
 .calendar-area .week_box { display: flex; align-items: center; } 
@@ -169,10 +170,10 @@ body.scroll-lock { overflow: hidden; }
 
 /* 모청 링크 공유 */
 .sc-share {position: relative;padding: 4rem 2rem 4rem;background: linear-gradient(135deg, #f9e9e8, #eee8f5); overflow: hidden;} 
-.sc-share::after { content: ""; position: absolute;inset: 0; pointer-events: none;opacity: 0.4;background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); } 
+.sc-share::after {content: ""; position: absolute;inset: 0; pointer-events: none;opacity: 0.4;background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");} 
 .sc-share .txt {margin-top: 1.4rem; font-size: 1.6rem; text-align: center; font-weight: 500; } 
-.sc-share .btn-copy {display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 1.4rem; width: 100%; padding: 1rem 0; border-radius: 1rem; color: #fff; font-size: 12px;} 
-.sc-share .btn-copy { background: #987D83; box-shadow: 0 2px 8px rgb(152 125 131 / 60%); }
+.sc-share .btn-copy {display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 2rem; width: 100%; padding: 1rem 0; border-radius: 1rem; color: #fff; font-size: 12px;} 
+.sc-share .btn-copy {background: #987D83; box-shadow: 0 2px 8px rgb(152 125 131 / 60%); }
 .sc-share .btn-copy img {width: 1.4rem; height: 1.4rem;}
 
 footer { padding: 2rem 0; text-align: center; color: #707070; font-size: 1rem;} 
