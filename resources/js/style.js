@@ -374,14 +374,17 @@ $(window).on('scroll', showScrollMotion);s
 });//js
 
 
+
 $(function () {
     const bgmBox = document.querySelector('.bgm-box');
+    if (!bgmBox) return;
+
     const bgm = bgmBox.querySelector('.bgm');
-    const bgmIcon = bgmBox.querySelector('.btn-bgm i');
 
     // 재생 상태 변경
     function updateBgmState(isPlaying) {
-        bgmIcon.className = isPlaying ? 'icon-play' : 'icon-play';
+        bgmBox.classList.toggle('is-playing', isPlaying);
+
         bgmBox.setAttribute(
             'aria-label',
             isPlaying ? '배경음악 일시정지' : '배경음악 재생'
@@ -393,13 +396,11 @@ $(function () {
         if (bgm.paused) {
             try {
                 await bgm.play();
-                updateBgmState(true);
             } catch (error) {
                 console.log('음악 재생에 실패했습니다.', error);
             }
         } else {
             bgm.pause();
-            updateBgmState(false);
         }
     }
 
@@ -414,11 +415,14 @@ $(function () {
         }
     });
 
-    // 자동재생 상태 동기화
+    // 재생 상태 동기화
     bgm.addEventListener('play', () => updateBgmState(true));
     bgm.addEventListener('pause', () => updateBgmState(false));
 
-});//js
+    // 초기 재생 상태 확인
+    updateBgmState(!bgm.paused);
+});
+
 
 
 $(function () {
