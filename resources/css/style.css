@@ -34,12 +34,6 @@
 	font-weight: 600;
 	src: url("font/Lora-SemiBold.ttf") format("truetype");
 }
-@font-face {
-	font-family: "jost";
-	font-style: normal;
-	font-weight: 600;
-	src: url("font/Jost_latin.woff2") format("woff2");
-}
 
 /* reset */
 html {
@@ -191,9 +185,9 @@ body.scroll-lock {
 	width: 3rem;
 	height: 3rem;
 	border-radius: 2rem;
-	color: #333;
+	color: #555;
 	font-size: 1rem;
-	font-family: "Lora", serif;
+	font-family: "Cinzel", serif;
 	background: rgba(255, 255, 255, 0.35);
 	backdrop-filter: blur(12px);
 	-webkit-backdrop-filter: blur(12px);
@@ -290,17 +284,19 @@ body.scroll-lock {
 	overflow: hidden;
 }
 .sc-main .name {
-	font-size: 1.2rem;
+	font-size: 1.4rem;
 	font-family: "Lora", serif;
+	font-family: "Cinzel", serif;
 	letter-spacing: 1px;
 	font-style: normal;
+	font-weight: 500;
 	color: #fff;
 	text-align: center;
 	opacity: 0;
 	animation: write 3.5s steps(30, end) forwards;
 }
 .wedding-txt {
-	margin: 6rem 0 0 1rem;
+	margin: 8rem 0 0 1rem;
 	opacity: 0;
 	filter: blur(8px);
 	transform: translateY(30px) rotate(352deg);
@@ -314,7 +310,6 @@ body.scroll-lock {
 	font-size: 13rem;
 	line-height: 7rem;
 	font-family: "Francisco", serif;
-	/* font-family: "jost", serif; */
 	text-align: center;
 }
 .wedding-txt.is-active {
@@ -347,8 +342,12 @@ body.scroll-lock {
 	color: #fff;
 }
 .sc-main .date-txt {
-	font-size: 1.4rem;
+	margin-top: 0.5rem;
+	font-size: 1.6rem;
 	color: #fff;
+	font-family: "Cinzel", serif;
+	opacity: 0.8;
+	font-weight: 400;
 }
 @keyframes write {
 	to {
@@ -495,7 +494,7 @@ body.scroll-lock {
 .tit {
 	font-size: 2.2rem;
 	text-transform: uppercase;
-	font-family: "Lora", serif;
+	font-family: "Cinzel", serif;
 	text-align: center;
 }
 .sc-calendar .txt {
