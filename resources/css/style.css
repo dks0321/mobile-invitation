@@ -79,7 +79,7 @@ body.scroll-lock { overflow: hidden; }
 
 /* 일정 달력 */
 .sc-calendar { position: relative; min-height: 488px; background: #fff; overflow: hidden; } 
-.sc-calendar::after {content: "";position: absolute;inset: 0;pointer-events: none;opacity: 0.3;background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");} 
+.sc-calendar::after {content: "";position: absolute;inset: 0;pointer-events: none;opacity: 0.2;background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");} 
 .sc-calendar .group-calendar { position: absolute; top: 0; width: 100%; padding: 9rem 2rem; z-index: 1; } 
 .calendar-area { margin-top: 2.4rem; } 
 .calendar-area .week_box { display: flex; align-items: center; } 
