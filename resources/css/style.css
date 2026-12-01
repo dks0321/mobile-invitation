@@ -31,8 +31,8 @@ body.scroll-lock { overflow: hidden; }
 .btn-top { position: fixed; bottom: 10rem; left: 88vw; display: flex; justify-content: center; align-items: center; width: 3rem; height: 3rem; border-radius: 2rem; color: #141414; font-size: 1.1rem; background: #f1ebff; box-shadow: 1px 1px 4px 1px rgb(0 0 0 / 10%); z-index: 2; } 
 
 /* bgm */
-.bgm-box { position: absolute; right: 20px; top: 20px; z-index: 4; display: flex; align-items: center; gap: 10px; padding: 7px 15px 7px 7px; } 
-.bgm-lp { position: relative; display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 32px; height: 32px; border: 0; border-radius: 50%; background: #00000065; cursor: pointer; } 
+.bgm-box {position: absolute;right: 20px;top: 20px;display: flex; align-items: center;gap: 8px;padding: 7px 15px 7px 7px;} 
+.bgm-lp {position: relative; display: flex; align-items: center;justify-content: center; flex-shrink: 0;width: 32px;height: 32px; border: 0; border-radius: 50%; background: #00000065; cursor: pointer; } 
 .bgm-lp::after { position: absolute; display: block; content: ''; width: 32px; height: 32px; background: url(../img/ico-lp2.png) no-repeat center; background-size: contain; } 
 .bgm-info {opacity: 0.8;} 
 .bgm-tit {color: #51463e; color: #fff;font-size: 11px;} 
