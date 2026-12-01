@@ -305,7 +305,7 @@ $(function () {
             }, 300).addClass('on');
         } else {
             $accountBtn.stop().animate({
-                height: 50
+                height: 40
             }, 300).removeClass('on');
         }
     });
@@ -313,11 +313,12 @@ $(function () {
     $('.btn-copy').click(function () {
 
         var copyTxt = $(this).data('copy');
+        var message = $(this).data('message') || copyTxt + ' 복사되었습니다.';
 
         if (navigator.clipboard && window.isSecureContext) {
 
             navigator.clipboard.writeText(copyTxt).then(function () {
-                alert(copyTxt + ' 복사되었습니다.');
+                alert(message);
             });
 
         } else {
@@ -329,7 +330,7 @@ $(function () {
             document.execCommand('copy');
             $temp.remove();
 
-            alert(copyTxt + ' 복사되었습니다.');
+            alert(message);
         }
 
     });
@@ -337,40 +338,40 @@ $(function () {
 
 }); //js
 
-$(function(){
+$(function () {
     // 텍스트 애니메이션
-var scrollTargets = [
-    '.group-greeting',
-    '.group-location',
-    '.sc-gallery .inner',
-    '.sc-account .tit',
-    '.sc-account .txt',
-    '.sc-account .account-box',
-];
+    var scrollTargets = [
+        '.group-greeting',
+        '.group-location',
+        '.sc-gallery .inner',
+        '.sc-account .tit',
+        '.sc-account .txt',
+        '.sc-account .account-box',
+    ];
 
-function showScrollMotion() {
-    scrollTargets.forEach(function(selector) {
-        var $target = $(selector);
+    function showScrollMotion() {
+        scrollTargets.forEach(function (selector) {
+            var $target = $(selector);
 
-        if (!$target.length || $target.hasClass('is-active')) return;
+            if (!$target.length || $target.hasClass('is-active')) return;
 
-        var targetTop = $target.offset().top;
-        var scrollBottom = $(window).scrollTop() + $(window).height();
+            var targetTop = $target.offset().top;
+            var scrollBottom = $(window).scrollTop() + $(window).height();
 
-        // 화면에 진입하면 애니메이션 실행
-        if (scrollBottom >= targetTop + 100) {
-            $target.addClass('is-active').animate({
-                opacity: 1
-            }, 2000);
-        }
-    });
-}
+            // 화면에 진입하면 애니메이션 실행
+            if (scrollBottom >= targetTop + 100) {
+                $target.addClass('is-active').animate({
+                    opacity: 1
+                }, 2000);
+            }
+        });
+    }
 
-// 처음 로드 시 확인
-showScrollMotion();
+    // 처음 로드 시 확인
+    showScrollMotion();
 
-// 스크롤 시 확인
-$(window).on('scroll', showScrollMotion);s
+    // 스크롤 시 확인
+    $(window).on('scroll', showScrollMotion); s
 });//js
 
 
@@ -436,7 +437,7 @@ $(function () {
     }, {
         threshold: 0.3
     });
-    
+
     document.querySelectorAll('.wedding-txt').forEach(el => {
         observer.observe(el);
     });
