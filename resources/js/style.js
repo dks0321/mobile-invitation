@@ -100,7 +100,7 @@ $(function () {
         $('body').addClass('scroll-lock');
 
         // 안내 문구
-        $('.gallery-notice').stop(true, true).fadeIn(400).delay(2000).fadeOut(400);
+        $('.gallery-notice').stop(true, true).fadeIn(400).delay(1000).fadeOut(400);
     });
 
     // 닫기
@@ -120,7 +120,6 @@ $(function () {
         }
 
     });
-
 
     //d-day
     var targetDate = new Date('2027-12-04');
