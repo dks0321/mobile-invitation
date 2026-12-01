@@ -29,12 +29,24 @@
 
 <body>
     <div class="container">
-        <div class="bgm-box"><audio class="bgm" src="resources/img/music-bg.mp3" autoplay loop controls></audio></div>
-        <div class="main">
+        <div class="bgm-box" role="button" tabindex="0" aria-label="배경음악 재생">
+            <audio class="bgm" src="resources/img/music-bg.mp3" autoplay loop></audio>
+            <span class="btn-bgm" aria-hidden="true">
+                <i class="icon-play"></i>
+            </span>
+            <div class="bgm-info">
+                <p class="bgm-title">생각을 멈추다 보면</p>
+                <p class="bgm-artist">최유리 & 진영</p>
+            </div>
+        </div>
+        <div class="sc-main">
             <div class="inner">
                 <div>
-                    <p class="wedding-txt">we're getting<br>married</p>
                     <h2 class="name">HEESOO & KYUNGSEO</h2>
+                    <div class="wedding-txt">
+                        <p>We are</p>
+                        <p>getting married</p>
+                    </div>
                 </div>
                 <div class="wedding-info-area">
                     <div class="location-box">
@@ -46,7 +58,7 @@
             </div>
         </div>
         <div class="sc-greeting">
-            <i class="ico"></i>
+            <i class="ico" aria-hidden="true"></i>
             <div class="group-greeting">
                 <p class="greeting-txt">
                     사랑은 서로를 완성시키는 것이 아니라<br> 서로를 더 나은 사람으로 만드는 것이다.<br><br>
@@ -104,39 +116,42 @@
             <div class="calendar-bg"><img src="resources/img/calendar-bg.png" alt></div>
         </div>
         <div class="sc-location">
-            <h3 class="tit">location</h3>
-            <a href="tel:0317216700" class="link-tel">동서울웨딩컨벤션<i class="ico-tel"></i></a>
-            <button type="button" class="btn-copy" data-copy="경기도 성남시 수정구 복정로 76">경기도 성남시 수정구 복정로 76 <i
-                    class="ico-copy"></i></button>
-            <figure class="map">
-                <a href="https://map.naver.com/p/search/동서울웨딩컨벤션" target="_blank" rel="noopener"> <img
-                        src="resources/img/naver_map.png" alt="동서울웨딩컨벤션 네이버지도 바로가기"> </a>
+            <div class="group-location">
+                <h3 class="tit">location</h3>
+                <a href="tel:0317216700" class="link-tel">동서울웨딩컨벤션<i class="ico-tel"></i></a>
+                <button type="button" class="btn-copy" data-copy="경기도 성남시 수정구 복정로 76">경기도 성남시 수정구 복정로 76 <i
+                        class="ico-copy"></i></button>
+                <figure class="map">
+                    <a href="https://map.naver.com/p/search/동서울웨딩컨벤션" target="_blank" rel="noopener"> <img
+                            src="resources/img/naver_map.png" alt="동서울웨딩컨벤션 네이버지도 바로가기"> </a>
 
-            </figure>
+                </figure>
 
-            <div class="map-box">
-                <a href="https://tmap.life/a8ae15d1" class="link-map">T맵</a>
-                <a href="https://naver.me/xXnWL0kD" class="link-map">네이버 지도</a>
-                <a href="https://kko.to/ZnVtMQdrk6" class="link-map">카카오 지도</a>
-            </div>
-            <div class="public-transit">
-                <h3 class="tit">지하철</h3>
-                <div class="txt">
-                    <p>분당선 / 8호선 복정역 2번 출구 셔틀버스 이용</p>
+                <div class="map-box">
+                    <a href="https://tmap.life/a8ae15d1" class="link-map">T맵</a>
+                    <a href="https://naver.me/xXnWL0kD" class="link-map">네이버 지도</a>
+                    <a href="https://kko.to/ZnVtMQdrk6" class="link-map">카카오 지도</a>
                 </div>
-                <h3 class="tit">버스</h3>
-                <div class="txt">
-                    <p>일반 : 500-5번, 100번, 119번, 30번, 32번, 357번</p>
-                    <p>좌석 : 500-1번, 500-2번, 1117번</p>
-                    <p>간선 : 302번, 303번, 452번</p>
-                    <p>지선 : 4425번</p>
-                    <p>광역 : 9403번</p>
+                <div class="public-transit">
+                    <h3 class="tit">지하철</h3>
+                    <div class="txt">
+                        <p>분당선 / 8호선 복정역 2번 출구 셔틀버스 이용</p>
+                    </div>
+                    <h3 class="tit">버스</h3>
+                    <div class="txt">
+                        <p>일반 : 500-5번, 100번, 119번, 30번, 32번, 357번</p>
+                        <p>좌석 : 500-1번, 500-2번, 1117번</p>
+                        <p>간선 : 302번, 303번, 452번</p>
+                        <p>지선 : 4425번</p>
+                        <p>광역 : 9403번</p>
+                    </div>
+                    <h3 class="tit">주차</h3>
+                    <div class="txt">동서울웨딩컨벤션 주차장 (1300대 수용 3시간 무료)</div>
                 </div>
-                <h3 class="tit">주차</h3>
-                <div class="txt">동서울웨딩컨벤션 주차장 (1300대 수용 3시간 무료)</div>
             </div>
         </div>
         <div class="sc-gallery">
+            <div class="inner">
             <h3 class="tit">gallery</h3>
             <p class="txt">사진을 클릭하시면 전체 화면 보기가 가능합니다</p>
             <div class="group-gallery">
@@ -171,6 +186,7 @@
                     <div class="swiper-button-next"></div>
                 </div>
             </div>
+        </div>
         </div>
         <div class="sc-account">
             <div class="inner">

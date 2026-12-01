@@ -6,7 +6,7 @@ $(function () {
     //파티클
     let isRunning = true;
 
-    const duration = 1000 * 90; // 최대 90초
+    const duration = 1000 * 120; // 최대 120초
     const animationEnd = Date.now() + duration;
 
     const interval = setInterval(function () {
@@ -33,22 +33,20 @@ $(function () {
         });
     }, 350);
 
-    //텍스트 애니메이션
-    var $greetingTxt = $('.group-greeting');
+    // var $greetingTxt = $('.group-greeting');
 
-    // $greetingTxt.hide();
 
-    function showGreeting() {
-        if ($(window).scrollTop() >= 300) {
-            $greetingTxt.animate({
-                opacity: 1
-            }, 2000);
-            $(window).off('scroll', showGreeting);
-        }
-    }
+    // function showGreeting() {
+    //     if ($(window).scrollTop() >= 300) {
+    //         $greetingTxt.animate({
+    //             opacity: 1
+    //         }, 2000);
+    //         $(window).off('scroll', showGreeting);
+    //     }
+    // }
 
-    showGreeting(); // 처음 로드 시 확인
-    $(window).on('scroll', showGreeting);
+    // showGreeting(); // 처음 로드 시 확인
+    // $(window).on('scroll', showGreeting);
 
 
     // 갤러리
@@ -102,7 +100,7 @@ $(function () {
         $('body').addClass('scroll-lock');
 
         // 안내 문구
-    $('.gallery-notice') .stop(true, true) .fadeIn(400) .delay(3000) .fadeOut(400);
+        $('.gallery-notice').stop(true, true).fadeIn(400).delay(2000).fadeOut(400);
     });
 
     // 닫기
@@ -159,7 +157,6 @@ $(function () {
         const queue = [];
 
 
-        // 기존 HTML 구조 저장
         $.each(contents, function (_, node) {
 
             // 텍스트
@@ -339,5 +336,104 @@ $(function () {
     });
 
 
-});
+}); //js
+
+$(function(){
+    // 텍스트 애니메이션
+var scrollTargets = [
+    '.group-greeting',
+    '.group-location',
+    '.sc-gallery .inner',
+    '.sc-account .inner'
+];
+
+function showScrollMotion() {
+    scrollTargets.forEach(function(selector) {
+        var $target = $(selector);
+
+        if (!$target.length || $target.hasClass('is-active')) return;
+
+        var targetTop = $target.offset().top;
+        var scrollBottom = $(window).scrollTop() + $(window).height();
+
+        // 화면에 진입하면 애니메이션 실행
+        if (scrollBottom >= targetTop + 100) {
+            $target.addClass('is-active').animate({
+                opacity: 1
+            }, 2000);
+        }
+    });
+}
+
+// 처음 로드 시 확인
+showScrollMotion();
+
+// 스크롤 시 확인
+$(window).on('scroll', showScrollMotion);s
+});//js
+
+
+$(function () {
+    const bgmBox = document.querySelector('.bgm-box');
+    const bgm = bgmBox.querySelector('.bgm');
+    const bgmIcon = bgmBox.querySelector('.btn-bgm i');
+
+    // 재생 상태 변경
+    function updateBgmState(isPlaying) {
+        bgmIcon.className = isPlaying ? 'icon-play' : 'icon-play';
+        bgmBox.setAttribute(
+            'aria-label',
+            isPlaying ? '배경음악 일시정지' : '배경음악 재생'
+        );
+    }
+
+    // 재생 / 정지
+    async function toggleBgm() {
+        if (bgm.paused) {
+            try {
+                await bgm.play();
+                updateBgmState(true);
+            } catch (error) {
+                console.log('음악 재생에 실패했습니다.', error);
+            }
+        } else {
+            bgm.pause();
+            updateBgmState(false);
+        }
+    }
+
+    // 마우스 클릭
+    bgmBox.addEventListener('click', toggleBgm);
+
+    // 키보드 접근성
+    bgmBox.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            toggleBgm();
+        }
+    });
+
+    // 자동재생 상태 동기화
+    bgm.addEventListener('play', () => updateBgmState(true));
+    bgm.addEventListener('pause', () => updateBgmState(false));
+
+});//js
+
+
+$(function () {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-active');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.3
+    });
+    
+    document.querySelectorAll('.wedding-txt').forEach(el => {
+        observer.observe(el);
+    });
+});//js
 
