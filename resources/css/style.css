@@ -31,16 +31,15 @@ body.scroll-lock { overflow: hidden; }
 .btn-top {position: fixed; bottom: 10rem; left: 88vw; display: flex; justify-content: center; align-items: center; width: 3rem; height: 3rem;border-radius: 2rem; color: #333;font-size: 1rem;font-family: "Lora", serif;background: rgba(255, 255, 255, 0.35);backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.65);box-shadow: 0 4px 16px rgba(120, 100, 110, 0.08), inset 0 1px 1px rgba(255, 255, 255, 0.8);box-shadow: 1px 1px 4px 1px rgb(0 0 0 / 10%); z-index: 2;}
 
 /* bgm */
-.bgm-box {position: absolute;right: 20px;top: 20px;display: flex; align-items: center;gap: 8px;padding: 7px 15px 7px 7px;} 
-.bgm-lp {position: relative; display: flex; align-items: center;justify-content: center; flex-shrink: 0;width: 32px;height: 32px; border: 0; border-radius: 50%; background: #00000065; cursor: pointer; } 
-.bgm-lp::after { position: absolute; display: block; content: ''; width: 32px; height: 32px; background: url(../img/ico-lp2.png) no-repeat center; background-size: contain; } 
+.bgm-box {position: absolute;right: 20px;top: 20px;display: flex; align-items: center;gap: 5px;} 
+.bgm-lp {position: relative; display: flex; align-items: center;justify-content: center; flex-shrink: 0;width: 32px;height: 32px;border-radius: 50%;background: #00000065;cursor: pointer;} 
+.bgm-lp::after { position: absolute; display: block; content: '';width: 32px;height: 32px;background: url(../img/ico-lp2.png) no-repeat center;background-size: contain; } 
 .bgm-info {opacity: 0.8;} 
 .bgm-tit {color: #51463e; color: #fff;font-size: 11px;} 
 .bgm-artist {color: #99918b; color: #fff;font-size: 9px;} 
-.bgm-lp:focus-visible { outline: 2px solid #8c6f5c; outline-offset: 3px; } 
-.bgm-lp .ico { width: 32px; height: 32px; animation: rotateBgm 4s linear infinite; animation-play-state: paused; } 
-.bgm-box.is-playing .bgm-lp .ico { animation-play-state: running; } 
-
+.bgm-lp:focus-visible {outline: 2px solid #8c6f5c;outline-offset: 3px;} 
+.bgm-lp .ico {width: 32px; height: 32px;opacity: 0.8;animation: rotateBgm 4s linear infinite;animation-play-state: paused;} 
+.bgm-box.is-playing .bgm-lp .ico {animation-play-state: running;} 
 @keyframes rotateBgm { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 
 /* main visual */
@@ -57,8 +56,7 @@ body.scroll-lock { overflow: hidden; }
 .sc-main .wedding-info-area .hall { margin-top: 5px; font-size: 1.4rem; color: #fff; } 
 .sc-main .wedding-info-area .address { margin-top: 3px; font-size: 1.3rem; color: #fff; } 
 .sc-main .date-txt { font-size: 1.4rem; color: #fff; } 
-@keyframes write { to { opacity: 1; } 
- }
+@keyframes write { to { opacity: 1; } }
 
 /* 인사말 */
 .sc-greeting { position: relative; background: linear-gradient(#dbe6ff, #fff); padding: 10rem 2rem; box-sizing: border-box; overflow-x: hidden; } 
@@ -99,15 +97,10 @@ body.scroll-lock { overflow: hidden; }
 .dday-box.done::after { animation: cursor 0.7s 3, hideCursor 0s 2.1s forwards; } 
 .typing-word { display: inline-block; } 
 .ico-love { display: inline-block; transform: scale(0); animation: heartPop 0.45s cubic-bezier(0.2, 1.6, 0.3, 1) forwards; margin: 0 3px; } 
-@keyframes cursor { 50% { opacity: 0; } 
- }
-@keyframes hideCursor { to { opacity: 0; } 
- }
-@keyframes heartPop { 
- 0% { transform: scale(0); opacity: 0; } 70% { transform: scale(1.25); opacity: 1; } 100% { transform: scale(1); opacity: 1; } 
- }
-@keyframes bounce { 0%, 100% { transform: translateY(0); } 30% { transform: translateY(-2px); } 50% { transform: translateY(0); } 70% { transform: translateY(-2px); } 
- }
+@keyframes cursor { 50% { opacity: 0; } }
+@keyframes hideCursor { to { opacity: 0; } }
+@keyframes heartPop { 0% { transform: scale(0); opacity: 0; } 70% { transform: scale(1.25); opacity: 1; } 100% { transform: scale(1); opacity: 1; } }
+@keyframes bounce { 0%, 100% { transform: translateY(0); } 30% { transform: translateY(-2px); } 50% { transform: translateY(0); } 70% { transform: translateY(-2px); } }
 
 /* 위치 */
 .sc-location { padding: 9rem 0 5rem; text-align: center; background: linear-gradient(#f0f4ff 8%, #fffceb); } 
@@ -166,9 +159,9 @@ body.scroll-lock { overflow: hidden; }
 .account-item .btn-copy { color: #555; font-weight: 600; } 
 
 /* 모청 링크 공유 */
-.sc-share { position: relative; padding: 4rem 2rem 6rem; background: linear-gradient(135deg, #f9e9e8, #eee8f5); overflow: hidden; } 
-.sc-share::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.4; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); } 
-.sc-share .btn-copy {display: flex; justify-content: center; align-items: center; gap: 12px;margin-top: 2rem;width: 100%;padding: 1rem 0;border-radius: 1rem;color: #fff;font-size: 14px;background: rgba(152, 125, 131, 0.78);backdrop-filter: blur(12px);-webkit-backdrop-filter: blur(12px);border: 1px solid rgba(255, 255, 255, 0.3); box-shadow: 0 2px 8px rgb(152 125 131 / 40%), inset 0 1px 1px rgba(255, 255, 255, 0.25);}
+.sc-share {position: relative; padding: 4rem 2rem 6rem; background: linear-gradient(135deg, #FAF7F0, #EDE5D8); overflow: hidden; } 
+.sc-share::after {content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.4; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); } 
+.sc-share .btn-copy {display: flex; justify-content: center; align-items: center; gap: 12px;margin-top: 2rem;width: 100%;padding: 1rem 0;border-radius: 1rem;color: #fff;font-size: 14px;background: rgba(136, 119, 106, 0.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.3); box-shadow: 0 2px 8px rgb(136 119 106 / 35%), inset 0 1px 1px rgba(255, 255, 255, 0.25);}
 .sc-share .btn-copy img {width: 1.4rem; height: 1.4rem;} 
 
-footer { padding: 2rem 0; text-align: center; color: #707070; font-size: 1rem; } 
+footer {padding: 2rem 0;text-align: center;color: #707070;font-size: 1rem;} 
