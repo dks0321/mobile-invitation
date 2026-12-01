@@ -28,7 +28,7 @@ body.scroll-lock { overflow: hidden; }
 
 /* base */
 .container { max-width: 72rem; min-width: 32rem; margin: 0 auto; } 
-.btn-top { position: fixed; bottom: 10rem; left: 88vw; display: flex; justify-content: center; align-items: center; width: 3rem; height: 3rem; border-radius: 2rem; color: #141414; font-size: 1.1rem; background: #f1ebff; box-shadow: 1px 1px 4px 1px rgb(0 0 0 / 10%); z-index: 2; } 
+.btn-top {position: fixed; bottom: 10rem; left: 88vw; display: flex; justify-content: center; align-items: center; width: 3rem; height: 3rem;border-radius: 2rem; color: #333;font-size: 1rem;font-family: "Lora", serif;background: rgba(255, 255, 255, 0.35);backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.65);box-shadow: 0 4px 16px rgba(120, 100, 110, 0.08), inset 0 1px 1px rgba(255, 255, 255, 0.8);box-shadow: 1px 1px 4px 1px rgb(0 0 0 / 10%); z-index: 2;}
 
 /* bgm */
 .bgm-box {position: absolute;right: 20px;top: 20px;display: flex; align-items: center;gap: 8px;padding: 7px 15px 7px 7px;} 
@@ -168,7 +168,6 @@ body.scroll-lock { overflow: hidden; }
 /* 모청 링크 공유 */
 .sc-share { position: relative; padding: 4rem 2rem 4rem; background: linear-gradient(135deg, #f9e9e8, #eee8f5); overflow: hidden; } 
 .sc-share::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.4; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); } 
-.sc-share .txt { margin-top: 1.4rem; font-size: 1.6rem; text-align: center; font-weight: 500; } 
 .sc-share .btn-copy {display: flex; justify-content: center; align-items: center; gap: 12px;margin-top: 2rem;width: 100%;padding: 1rem 0;border-radius: 1rem; color: #fff;font-size: 12px;background: rgba(152, 125, 131, 0.78);backdrop-filter: blur(12px);-webkit-backdrop-filter: blur(12px);border: 1px solid rgba(255, 255, 255, 0.3); box-shadow: 0 2px 8px rgb(152 125 131 / 40%), inset 0 1px 1px rgba(255, 255, 255, 0.25);}
 .sc-share .btn-copy img { width: 1.4rem; height: 1.4rem; } 
 
