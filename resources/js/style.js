@@ -344,7 +344,9 @@ var scrollTargets = [
     '.group-greeting',
     '.group-location',
     '.sc-gallery .inner',
-    '.sc-account .inner'
+    '.sc-account .tit',
+    '.sc-account .txt',
+    '.sc-account .account-box',
 ];
 
 function showScrollMotion() {
