@@ -202,11 +202,11 @@ body.scroll-lock {
 /* bgm */
 .bgm-box {
 	position: absolute;
-	right: 20px;
+	right: 10px;
 	top: 20px;
 	display: flex;
-	align-items: center;
-	gap: 5px;
+	/* align-items: center;
+	gap: 5px; */
 }
 .bgm-lp {
 	position: relative;
@@ -230,17 +230,22 @@ body.scroll-lock {
 	background-size: contain;
 }
 .bgm-info {
+	margin-top: 7px;
+	display: grid;
+	gap: 7px;
 	opacity: 0.8;
 }
 .bgm-tit {
 	color: #51463e;
 	color: #fff;
 	font-size: 11px;
+	writing-mode: vertical-rl;
 }
 .bgm-artist {
 	color: #99918b;
 	color: #fff;
 	font-size: 9px;
+	writing-mode: vertical-rl;
 }
 .bgm-lp:focus-visible {
 	outline: 2px solid #8c6f5c;
