@@ -360,7 +360,7 @@ $(function () {
             if (scrollBottom >= targetTop + 300) {
                 $target.addClass('is-active').animate({
                     opacity: 1
-                }, 2000);
+                }, 1500);
             }
         });
     }
