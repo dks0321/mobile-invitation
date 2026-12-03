@@ -38,7 +38,7 @@ body.scroll-lock {overflow: hidden;}
 .bgm-artist {color: #99918b;color: #fff;font-size: 9px;writing-mode: vertical-rl;} 
 .bgm-lp:focus-visible {outline: 2px solid #8c6f5c;outline-offset: 3px;} 
 .bgm-lp .ico {width: 32px;height: 32px;opacity: 0.8;animation: rotateBgm 4s linear infinite;animation-play-state: paused;} 
-.bgm-box.is-playing .bgm-lp .ico {animation-play-state: running;} 
+.bgm-box.is-playing .bgm-lp .ico {animation-play-state: running;}
 @keyframes rotateBgm {from {transform: rotate(0deg);} to {transform: rotate(360deg);}}
 
 /* main visual */
@@ -47,8 +47,7 @@ body.scroll-lock {overflow: hidden;}
 .wedding-txt {margin: 8rem 0 0 1rem;opacity: 0;filter: blur(8px);transform: translateY(30px) rotate(352deg);transition: opacity 1.5s ease, filter 1.5s ease, transform 1.5s cubic-bezier(0.22, 1, 0.36, 1); } 
 .wedding-txt p {color: #f8f4e8;font-size: 13rem;line-height: 7rem;font-family: "Francisco", serif;text-align: center;} 
 .wedding-txt.is-active {opacity: 1;filter: blur(0);transform: translateY(0) rotate(352deg);} 
-.wedding-txt p:first-child {transition-delay: 0s;} 
-.wedding-txt p:last-child {transition-delay: 0.5s;} 
+
 .sc-main .wedding-info-area {padding-bottom: 3rem;opacity: 0;animation: write 3.5s steps(20, end) forwards;} 
 .sc-main .wedding-info-area .location-box {margin-top: 0.5rem;text-align: center;} 
 /* .sc-main .wedding-info-area .hall {margin-top: 5px;font-size: 1.4rem;color: #fff;} 
@@ -65,10 +64,10 @@ body.scroll-lock {overflow: hidden;}
 .sc-greeting .hosts-box {margin-top: 1.4rem;} 
 .sc-greeting .family {display: flex;align-items: center;justify-content: center;} 
 .sc-greeting .family:first-child {margin-top: 7.4rem;} 
-.sc-greeting .family:last-child {margin-top: 0.5rem;} 
-.sc-greeting .family .fx {display: flex;align-items: center;} 
-.sc-greeting .host {margin-left: 1.6rem;display: flex;align-items: center;} 
-.sc-greeting .host .phone img {display: block;margin-left: 0.6rem;width: 1.8rem;} 
+.sc-greeting .family:last-child {margin-top: 0.5rem;}
+.sc-greeting .family .fx {display: flex;align-items: center;}
+.sc-greeting .host {margin-left: 1.6rem;display: flex;align-items: center;}
+.sc-greeting .host .phone img {display: block;margin-left: 0.6rem;width: 1.8rem;}
 
 /* 일정 달력 */
 .sc-calendar {position: relative;min-height: 488px;background: #fff;overflow: hidden;} 
@@ -83,20 +82,21 @@ body.scroll-lock {overflow: hidden;}
 .calendar-area .date:last-child::after {position: absolute;top: 0;left: 50%;transform: translateX(-50%);display: block;content: "🖤";clear: both;width: 5rem;height: 5rem;font-size: 3.2rem;color: rgb(207, 0, 0);z-index: -1; } 
 .calendar-bg {position: absolute;opacity: 0.4;top: -628px;left: 0;} 
 .tit {font-size: 2.2rem;text-transform: uppercase;font-family: "Cinzel", serif;text-align: center;} 
-.sc-calendar .txt {font-size: 1.6rem;text-align: center;font-weight: 500;} 
-.sc-calendar .txt.banquet {font-size: 1.4rem;} 
+.sc-calendar .txt {font-size: 1.6rem;text-align: center;font-weight: 500;}
+.sc-calendar .txt.banquet {font-size: 1.4rem;}
 .sc-calendar .txt:first-of-type {margin-top: 1.2rem;} 
-.sc-calendar .calendar-box {margin: 4rem 0;} 
-.sc-calendar .calendar-box img {display: block;width: 100%;} 
-.sc-calendar .dday-box {display: flex;justify-content: center;align-items: center;gap: 5px;margin-top: 4rem;font-size: 1.6rem;} 
-.sc-calendar .ico-love {width: 2rem;height: 2rem;background: url(../img/ico-love.png) no-repeat center;background-size: contain;animation: bounce 1.5s ease-in-out infinite; } 
-.dday-box {display: inline-flex;align-items: center;white-space: nowrap;min-height: 24px;} 
-.dday-box.typing::after {content: "|";margin-left: 2px;animation: cursor 0.7s infinite;} 
-.dday-box.done::after {animation: cursor 0.7s 3, hideCursor 0s 2.1s forwards;} 
-.typing-word {display: inline-block;} 
+.sc-calendar .calendar-box {margin: 4rem 0;}
+.sc-calendar .calendar-box img {display: block;width: 100%;}
+.sc-calendar .dday-box {display: flex;justify-content: center;align-items: center;gap: 5px;margin-top: 4rem;font-size: 1.8rem;font-weight: 500;} 
+.sc-calendar .ico-love {width: 2rem;height: 2rem;background: url(../img/ico-love.png) no-repeat center;background-size: contain;animation: bounce 1.5s ease-in-out infinite;} 
+.sc-calendar .dDay {font-family: "Cinzel";font-weight: 600;}
+.dday-box {display: inline-flex;align-items: center;white-space: nowrap;min-height: 24px;}
+.dday-box.typing::after {content: "|";margin-left: 2px;animation: cursor 0.7s infinite;}
+.dday-box.done::after {animation: cursor 0.7s 3, hideCursor 0s 2.1s forwards;}
+.typing-word {display: inline-block;}
 .ico-love {display: inline-block;transform: scale(0);animation: heartPop 0.45s cubic-bezier(0.2, 1.6, 0.3, 1) forwards;margin: 0 3px;} 
-@keyframes cursor {50% {opacity: 0;}} 
-@keyframes hideCursor {to {opacity: 0;}} 
+@keyframes cursor {50% {opacity: 0;}}
+@keyframes hideCursor {to {opacity: 0;}}
 @keyframes heartPop {0% {transform: scale(0);opacity: 0;} 70% {transform: scale(1.25);opacity: 1;} 100% {transform: scale(1);opacity: 1;}} 
 @keyframes bounce {0%, 100% {transform: translateY(0);} 30% {transform: translateY(-2px);} 50% {transform: translateY(0);} 70% {transform: translateY(-2px); }}
 
@@ -117,7 +117,7 @@ body.scroll-lock {overflow: hidden;}
 .sc-location .public-transit .txt {margin-top: 0.8rem;text-align: left;} 
 .sc-location .public-transit .txt p + p {margin-top: 0.5rem;} 
 .sc-gallery {padding: 9rem 2rem;background: linear-gradient(#fffceb, #f0f4ff);} 
-.sc-gallery .inner {opacity: 0;} 
+.sc-gallery .inner {opacity: 0;}
 .sc-gallery .tit {text-align: center;} 
 .sc-gallery .txt {margin-top: 1.4rem;text-align: center;} 
 .gallery-list {display: grid;grid-template-columns: 1fr 1fr 1fr;gap: 10px;margin-top: 2rem;} 
