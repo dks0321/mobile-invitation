@@ -344,9 +344,7 @@ $(function () {
         '.group-greeting',
         '.group-location',
         '.sc-gallery .inner',
-        '.sc-account .tit',
-        '.sc-account .txt',
-        '.sc-account .account-box',
+        '.sc-account .inner'
     ];
 
     function showScrollMotion() {
