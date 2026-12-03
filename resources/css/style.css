@@ -3,8 +3,6 @@
 @font-face {font-family: "Gowun Batang";font-style: normal;font-weight: 600;src: url("font/GowunBatang-Bold.ttf") format("truetype"); } 
 @font-face {font-family: "Gowun dodum";font-style: normal;font-weight: 400;src: url("font/GowunDodum-Regular.ttf") format("truetype"); } 
 @font-face {font-family: "Inria";font-style: normal;font-weight: 700;src: url("font/InriaSerif-Bold.ttf") format("truetype"); } 
-@font-face {font-family: "Lora";font-style: normal;font-weight: 600;src: url("font/Lora-SemiBold.ttf") format("truetype"); } 
-
 /* reset */
 html {font-size: clamp(8px, 2.5vw, 10px);} 
 body {font-size: max(1.4rem, 14px);font-family: "Gowun dodum", sans-serif;color: #1a1f27;} 
@@ -31,27 +29,25 @@ body.scroll-lock {overflow: hidden;}
 
 /* bgm */
 .bgm-box {position: absolute;right: 10px;top: 10px;} 
-.bgm-lp {position: relative;display: flex;align-items: center;justify-content: center;flex-shrink: 0;width: 32px;height: 32px;border-radius: 50%;background: #00000065;cursor: pointer; } 
-.bgm-lp::after {position: absolute;display: block;content: "";width: 32px;height: 32px;opacity: 0.8;background: url(../img/ico-lp2.png) no-repeat center;background-size: contain; } 
+.bgm-lp {position: relative;display: flex;align-items: center;justify-content: center;flex-shrink: 0;width: 3.4rem;height: 3.4rem;border-radius: 50%;background: #00000065;cursor: pointer;opacity: 0.8;} 
+.bgm-lp::after {position: absolute;display: block;content: "";width: 3.4rem;height: 3.4rem;opacity: 0.8;background: url(../img/ico-lp2.png) no-repeat center;background-size: contain; } 
 .bgm-info {display: flex;flex-direction: row-reverse;margin: 3px 3px 0 0;opacity: 0.8;} 
 .bgm-tit {color: #51463e;color: #fff;font-size: 9px;writing-mode: vertical-rl;} 
 .bgm-artist {color: #99918b;color: #fff;font-size: 9px;writing-mode: vertical-rl;} 
 .bgm-lp:focus-visible {outline: 2px solid #8c6f5c;outline-offset: 3px;} 
-.bgm-lp .ico {width: 32px;height: 32px;opacity: 0.8;animation: rotateBgm 4s linear infinite;animation-play-state: paused;} 
+.bgm-lp .ico {width: 3.4rem;height: 3.4rem;opacity: 0.8;animation: rotateBgm 4s linear infinite;animation-play-state: paused;} 
 .bgm-box.is-playing .bgm-lp .ico {animation-play-state: running;}
 @keyframes rotateBgm {from {transform: rotate(0deg);} to {transform: rotate(360deg);}}
 
 /* main visual */
 .sc-main {width: 100%;height: 100dvh; /* background: #9E1313; */ background: url(../img/gallery03.jpg) no-repeat center;background-size: cover;position: sticky;top: 0;z-index: -1; } .sc-main .inner {display: flex;flex-direction: column;justify-content: space-between;height: 100%;padding: 10rem 0 2rem;overflow: hidden;} 
-.sc-main .name {font-size: 1.4rem;font-family: "Lora", serif;font-family: "Cinzel", serif;letter-spacing: 1px;font-style: normal;font-weight: 500;color: #fff;text-align: center;opacity: 0;animation: write 3.5s steps(30, end) forwards;} 
+.sc-main .name {font-size: 1.4rem;font-family: "Cinzel", serif;letter-spacing: 1px;font-style: normal;font-weight: 500;color: #fff;text-align: center;opacity: 0;animation: write 3.5s steps(30, end) forwards;} 
 .wedding-txt {margin: 8rem 0 0 1rem;opacity: 0;filter: blur(8px);transform: translateY(30px) rotate(352deg);transition: opacity 1.5s ease, filter 1.5s ease, transform 1.5s cubic-bezier(0.22, 1, 0.36, 1); } 
 .wedding-txt p {color: #f8f4e8;font-size: 13rem;line-height: 7rem;font-family: "Francisco", serif;text-align: center;} 
 .wedding-txt.is-active {opacity: 1;filter: blur(0);transform: translateY(0) rotate(352deg);} 
 
 .sc-main .wedding-info-area {padding-bottom: 3rem;opacity: 0;animation: write 3.5s steps(20, end) forwards;} 
-.sc-main .wedding-info-area .location-box {margin-top: 0.5rem;text-align: center;} 
-/* .sc-main .wedding-info-area .hall {margin-top: 5px;font-size: 1.4rem;color: #fff;} 
-.sc-main .wedding-info-area .address {margin-top: 3px;font-size: 1.3rem;color: #fff;}  */
+.sc-main .wedding-info-area .location-box {margin-top: 0.5rem;text-align: center;}
 .sc-main .date-txt {font-size: 1.8rem;color: #fff;font-family: "Cinzel", serif;opacity: 0.8;font-weight: 400;} 
 @keyframes write {to {opacity: 1;}}
 
@@ -75,9 +71,9 @@ body.scroll-lock {overflow: hidden;}
 .sc-calendar .group-calendar {position: absolute;top: 0;width: 100%;padding: 9rem 2rem;z-index: 1;} 
 .calendar-area {margin-top: 2.4rem;} 
 .calendar-area .week_box {display: flex;align-items: center;} 
-.calendar-area .week {flex: 1;height: 4rem;line-height: 4rem;border-top: 1px solid #999;border-bottom: 1px solid #999;font-family: "Lora", serif;font-weight: 500;color: #3b3b3b;text-align: center; } 
+.calendar-area .week {flex: 1;height: 4rem;line-height: 4rem;border-top: 1px solid #999;border-bottom: 1px solid #999;font-family: "Cinzel", serif;font-weight: 500;color: #3b3b3b;text-align: center; } 
 .calendar-area .date_box {display: flex;align-items: center;} 
-.calendar-area .date {flex: 1;height: 5rem;line-height: 5rem;font-weight: 600;font-family: "Lora", serif;text-align: center;border-bottom: 1px solid #999; } 
+.calendar-area .date {flex: 1;height: 5rem;line-height: 5rem;font-weight: 600;font-family: "Cinzel", serif;text-align: center;border-bottom: 1px solid #999; } 
 .calendar-area .date:last-child {position: relative;color: #fff;} 
 .calendar-area .date:last-child::after {position: absolute;top: 0;left: 50%;transform: translateX(-50%);display: block;content: "🖤";clear: both;width: 5rem;height: 5rem;font-size: 3.2rem;color: rgb(207, 0, 0);z-index: -1; } 
 .calendar-bg {position: absolute;opacity: 0.4;top: -628px;left: 0;} 
@@ -87,12 +83,12 @@ body.scroll-lock {overflow: hidden;}
 .sc-calendar .txt:first-of-type {margin-top: 1.2rem;} 
 .sc-calendar .calendar-box {margin: 4rem 0;}
 .sc-calendar .calendar-box img {display: block;width: 100%;}
-.sc-calendar .dday-box {display: flex;justify-content: center;align-items: center;gap: 5px;margin-top: 4rem;font-size: 1.8rem;font-weight: 500;} 
-.sc-calendar .ico-love {width: 2rem;height: 2rem;background: url(../img/ico-love.png) no-repeat center;background-size: contain;animation: bounce 1.5s ease-in-out infinite;} 
-.sc-calendar .dDay {font-family: "Cinzel";font-weight: 600;}
-.dday-box {display: inline-flex;align-items: center;white-space: nowrap;min-height: 24px;}
+.dday-box {display: flex;justify-content: center;align-items: center;gap: 5px;white-space: nowrap;min-height: 24px;margin-top: 4rem;font-size: 1.7rem;font-weight: 500;}
+.dday-box.typing {opacity: 1;}
 .dday-box.typing::after {content: "|";margin-left: 2px;animation: cursor 0.7s infinite;}
 .dday-box.done::after {animation: cursor 0.7s 3, hideCursor 0s 2.1s forwards;}
+.sc-calendar .ico-love {width: 2rem;height: 2rem;background: url(../img/ico-love.png) no-repeat center;background-size: contain;animation: bounce 1.5s ease-in-out infinite;} 
+.sc-calendar .dDay {font-family: "Cinzel";font-weight: 600;}
 .typing-word {display: inline-block;}
 .ico-love {display: inline-block;transform: scale(0);animation: heartPop 0.45s cubic-bezier(0.2, 1.6, 0.3, 1) forwards;margin: 0 3px;} 
 @keyframes cursor {50% {opacity: 0;}}
