@@ -359,7 +359,7 @@ $(function () {
             var scrollBottom = $(window).scrollTop() + $(window).height();
 
             // 화면에 진입하면 애니메이션 실행
-            if (scrollBottom >= targetTop + 100) {
+            if (scrollBottom >= targetTop + 300) {
                 $target.addClass('is-active').animate({
                     opacity: 1
                 }, 2000);
